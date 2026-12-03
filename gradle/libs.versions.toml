@@ -5,6 +5,7 @@ kotlin = "2.4.21"
 intellij-idea = "2026.1.2"
 
 artemis4j = "9.9.4.2"
+autograder = { strictly = "0.8.7" }
 
 junit = "6.1.3"
 junit4 = "4.13.2"
@@ -24,6 +25,7 @@ archunit-junit5 = { module = "com.tngtech.archunit:archunit-junit5", version.ref
 archunit-core = { module = "com.tngtech.archunit:archunit", version.ref = "archunit" }
 
 artemis4j = { module = "edu.kit.kastel.sdq:artemis4j", version.ref = "artemis4j" }
+autograder-api = { module = "edu.kit.kastel.sdq:autograder-api", version.ref = "autograder" }
 junit4 = { module = "junit:junit", version.ref = "junit4" }
 
 [plugins]

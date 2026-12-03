@@ -65,6 +65,7 @@ dependencies {
     }
 
     implementation(libs.artemis4j)
+    implementation(libs.autograder.api)
 }
 
 tasks {
